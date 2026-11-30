@@ -1,0 +1,19 @@
+TESERACTO ENGLISH — WRITING LAB MAER 2.0
+Actualización del portal existente (no instalación desde cero).
+
+1. Descomprime el ZIP.
+2. En academia-teseracto/english, rama main, sube el CONTENIDO de SUBIR_A_GITHUB
+   conservando las carpetas (no subas la carpeta SUBIR_A_GITHUB como tal).
+   Deben sustituirse únicamente:
+   combos/index.html
+   combos/writing-exam/index.html
+3. Confirma el commit y espera a que GitHub Pages publique.
+4. Entra en https://academia-teseracto.github.io/english/combos/writing-exam/
+   Si ves la versión antigua, recarga la página.
+
+No borres ni reemplaces los demás archivos ni el portal principal.
+El índice nuevo del Writing Lab es autónomo y se puede abrir localmente
+en un navegador para probarlo. No necesita servidor.
+El progreso del nuevo módulo se guarda localmente con una clave nueva;
+no modifica las 60 etapas del portal ni los datos de la versión anterior.
+No incluye datos personales del alumnado. 
